@@ -1,0 +1,41 @@
+{
+  "weapons": [
+    { "id": "w1", "name": "مشاة", "nameEn": "Infantry", "emoji": "🪖", "attack": 10, "defense": 5, "cost": 100, "type": "land" },
+    { "id": "w2", "name": "دبابة", "nameEn": "Tank", "emoji": "🚗", "attack": 40, "defense": 30, "cost": 500, "type": "land" },
+    { "id": "w3", "name": "طائرة حربية", "nameEn": "Fighter Jet", "emoji": "✈️", "attack": 80, "defense": 20, "cost": 1200, "type": "air" },
+    { "id": "w4", "name": "سفينة حربية", "nameEn": "Warship", "emoji": "🚢", "attack": 60, "defense": 50, "cost": 1000, "type": "sea" },
+    { "id": "w5", "name": "صاروخ", "nameEn": "Missile", "emoji": "🚀", "attack": 200, "defense": 0, "cost": 3000, "type": "nuclear" },
+    { "id": "w6", "name": "مدفعية", "nameEn": "Artillery", "emoji": "💣", "attack": 35, "defense": 10, "cost": 400, "type": "land" },
+    { "id": "w7", "name": "غواصة", "nameEn": "Submarine", "emoji": "🌊", "attack": 90, "defense": 40, "cost": 2000, "type": "sea" },
+    { "id": "w8", "name": "قاذفة قنابل", "nameEn": "Bomber", "emoji": "💥", "attack": 120, "defense": 15, "cost": 2500, "type": "air" },
+    { "id": "w9", "name": "مروحية", "nameEn": "Helicopter", "emoji": "🚁", "attack": 55, "defense": 25, "cost": 800, "type": "air" },
+    { "id": "w10", "name": "قنبلة نووية", "nameEn": "Nuclear Bomb", "emoji": "☢️", "attack": 999, "defense": 0, "cost": 50000, "type": "nuclear" }
+  ],
+  "resources": [
+    { "id": "r1", "name": "ذهب", "emoji": "🥇", "description": "العملة الرئيسية" },
+    { "id": "r2", "name": "نفط", "emoji": "🛢️", "description": "وقود الجيش" },
+    { "id": "r3", "name": "حديد", "emoji": "⚙️", "description": "بناء الأسلحة" },
+    { "id": "r4", "name": "طعام", "emoji": "🌾", "description": "إعاشة الشعب" },
+    { "id": "r5", "name": "تقنية", "emoji": "🔬", "description": "تطوير الأسلحة" }
+  ],
+  "regions": [
+    { "id": "reg1", "name": "أوروبا", "color": "#3b82f6", "x": 48, "y": 28 },
+    { "id": "reg2", "name": "آسيا", "color": "#ef4444", "x": 65, "y": 32 },
+    { "id": "reg3", "name": "أفريقيا", "color": "#f59e0b", "x": 50, "y": 55 },
+    { "id": "reg4", "name": "أمريكا الشمالية", "color": "#10b981", "x": 22, "y": 30 },
+    { "id": "reg5", "name": "أمريكا الجنوبية", "color": "#8b5cf6", "x": 28, "y": 62 },
+    { "id": "reg6", "name": "أوقيانوسيا", "color": "#ec4899", "x": 78, "y": 65 },
+    { "id": "reg7", "name": "الشرق الأوسط", "color": "#f97316", "x": 58, "y": 42 }
+  ],
+  "events": [
+    "اندلعت حرب بين دولتين كبيرتين! 💥",
+    "تم اكتشاف حقل نفط ضخم! 🛢️",
+    "تحالف جديد يتشكل في المنطقة! 🤝",
+    "أزمة اقتصادية عالمية! 📉",
+    "ثورة تقنية تغير موازين القوى! 🔬",
+    "كارثة طبيعية تضرب أوروبا! 🌋",
+    "الأمم المتحدة تفرض عقوبات! 🏛️",
+    "سباق التسلح يشتعل! ⚔️"
+  ],
+  "flags": ["🇸🇦", "🇺🇸", "🇷🇺", "🇨🇳", "🇩🇪", "🇫🇷", "🇬🇧", "🇯🇵", "🇰🇷", "🇧🇷", "🇮🇳", "🇹🇷", "🇮🇷", "🇮🇱", "🇪🇬", "🇵🇰", "🇮🇩", "🇲🇽", "🇮🇹", "🇨🇦", "🇦🇺", "🇦🇷", "🇿🇦", "🇳🇬", "🇵🇱"]
+}
